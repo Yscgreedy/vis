@@ -25,6 +25,7 @@ def test_model_objects_can_be_instantiated() -> None:
 
     assert report.modules[0].name == "sample.app"
     assert report.interaction_edges[0].evidence[0].kind == EvidenceKind.CALL_SITE
+    assert report.interaction_edges[0].evidence[0].path == "sample/app.py"
 
 
 def test_entry_kind_values_are_stable() -> None:
